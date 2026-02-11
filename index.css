@@ -1,0 +1,452 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth; 
+}
+
+.header {
+    width: 100%;
+ 
+    /* background-color: lightcyan; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+    margin-bottom: 10px;
+    
+
+}
+
+.header,
+.navlinks {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 10px;
+}
+
+.navlinks .navlinkslabel {
+    text-decoration: none;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.navlinkslabel:hover {
+    border-bottom: 3px solid darkorange;
+    transition: 0.1s;
+
+}
+
+.home {
+       
+   
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    /* background-color: rgb(42, 208, 208); */
+    margin-top: 10px;
+
+}
+
+.me {
+    width: 100%;
+
+     background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.prf_image img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    margin: 20px;
+    border: 4px solid gold;
+
+
+}
+.prf_image img:hover{
+    box-shadow: 2px 1px 100px lightyellow;
+}
+
+.des .name {
+    font-family: 'Inter', 'Open Sans', sans-serif;
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #1a1a1a;
+}
+
+.des .role {
+    font-family: 'Poppins', 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.des .expl {
+    font-family: 'Inter', 'Open Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #666;
+    max-width: 600px;
+}
+
+.about-me {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+border: 2px solid gray;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 10px;
+
+}
+
+.about-me .desc {
+    font-family: 'Inter', 'Open Sans', sans-serif;
+    width: 60%;
+    height: auto;
+
+}
+
+.about-me .imge img {
+    width: 400px;
+    height: 400px;
+    border: 4px solid gold;
+    border-radius: 16px;
+    object-fit: fill;
+}
+
+.about-me .desc .heading {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-me .desc .ex {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #444;
+    max-width: 800px;
+    text-align: justify;
+}
+/* projects section  */
+.projects{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+border: 2px solid gray;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+    padding: 10px;
+}
+.project-card{
+    width: 20%;
+    height: auto;
+    border: 2px solid gold;
+    border-radius: 5px;
+    
+     /* background-color: lightgray; */
+}
+.project-card:hover{
+     box-shadow: 2px 1px 50px lightgreen;
+}
+.project-card .show{
+    width: 100%;
+    height: 60%;
+    border-bottom: 2px solid black;
+    /* border: 2px solid black; */
+}
+.project-card .name{
+    font-size: 26px;
+     font-family: 'Inter', 'Open Sans', sans-serif;
+     padding: 5px;
+
+}
+.project-card .detail{
+      font-size: 16px;
+     font-family: 'Inter', 'Open Sans', sans-serif;
+     padding: 5px;
+    
+}
+/* Main Section */
+.LogIn {
+    border: 2px solid #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    min-height: 500px;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Form Container */
+.LogIn form {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Labels */
+.LogIn label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Input Fields */
+.LogIn input[type="text"],
+.LogIn input[type="email"],
+.LogIn textarea {
+    width: 100%;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Input Focus Effect */
+.LogIn input[type="text"]:focus,
+.LogIn input[type="email"]:focus,
+.LogIn textarea:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Textarea Specific */
+.LogIn textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* SUBMIT BUTTON */
+.LogIn button[type="submit"],
+.LogIn .submit-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Hover Effect */
+.LogIn button[type="submit"]:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Active/Click Effect */
+.LogIn button[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .LogIn {
+        padding: 20px;
+    }
+    
+    .LogIn form {
+        padding: 30px 20px;
+    }
+    
+    .LogIn button[type="submit"] {
+        padding: 12px 24px;
+        font-size: 15px;
+    }
+}
+
+/* Error State */
+.LogIn input:invalid {
+    border-color: #ff6b6b;
+}
+
+/* Success State */
+.LogIn input:valid {
+    border-color: #51cf66;
+}
+/* Main Footer */
+.footer {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 60px 0 0;
+    margin-top: 80px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Container */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+/* Footer Columns */
+.footer-col h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #fff;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Underline Effect */
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.footer-col p {
+    color: #b0b0b0;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-desc {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+/* Footer Lists */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #b0b0b0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #667eea;
+    padding-left: 5px;
+}
+
+/* Contact Info */
+.contact-info li {
+    color: #b0b0b0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    background: #0f0f0f;
+    padding: 20px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 1px solid #333;
+}
+
+.footer-bottom p {
+    color: #888;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer {
+        padding: 40px 0 0;
+    }
+    
+    .footer-col {
+        text-align: center;
+    }
+    
+    .footer-col h4::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .contact-info li {
+        justify-content: center;
+    }
+}
